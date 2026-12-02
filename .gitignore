@@ -1,0 +1,27 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables and credentials
+.env
+
+# Datasets
+data/raw/*
+data/processed/*
+
+# macOS system files
+.DS_Store
+
+# IDE settings
+.vscode/
+
+# R temporary files
+.Rhistory
+.RData
+.Rproj.user/
+
+!data/raw/.gitkeep
+!data/processed/.gitkeep
